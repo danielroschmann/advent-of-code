@@ -49,8 +49,14 @@ func main() {
 
 	limit := min(3, len(keys))
 	top3CommonIds := keys[:limit]
+	top3LeastCommonIds := keys[len(keys)-limit:]
 
 	for _, ids := range top3CommonIds {
+		fmt.Println(ids)
+	}
+
+	fmt.Println("------------------------")
+	for _, ids := range top3LeastCommonIds {
 		fmt.Println(ids)
 	}
 }
